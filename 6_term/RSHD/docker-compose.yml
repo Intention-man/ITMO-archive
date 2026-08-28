@@ -43,7 +43,7 @@ services:
       - repl_net
 
   pgpool:
-    image: bitnami/pgpool:4
+    image: soldevelo/pgpool:4.6
     container_name: pgpool
     environment:
       PGPOOL_BACKEND_NODES: "0:pg_primary:5432,1:pg_sync:5432,2:pg_async:5432"
